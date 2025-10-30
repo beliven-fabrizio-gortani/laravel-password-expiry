@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Beliven\PasswordExpiry\Tests;
 
 use Beliven\PasswordExpiry\Traits\HasPasswordExpiration;
